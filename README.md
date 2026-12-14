@@ -57,13 +57,13 @@ npx eas-cli build -p android --profile preview
 
 ## Ekran görüntüleri
 
-- Liste ekranı: Eklenecek
-- Detay ekranı: Eklenecek
-- Kaydedilenler ekranı: Eklenecek
+| Liste | Detay | Kaydedilenler |
+| --- | --- | --- |
+| ![Podcast listesi](assets/screenshots/liste.png) | ![Podcast detayı](assets/screenshots/detay.png) | ![Kaydedilen podcastler](assets/screenshots/kaydedilenler.png) |
 
 ## Bağlantılar
 
 - [Android APK'yı indir (GitHub Release - v1.0.0)](https://github.com/ROONlN/bsm447-odev-G231210046/releases/download/v1.0.0/G231210046_TeknoCast-v1.0.0.apk)
 - [GitHub sürüm sayfası](https://github.com/ROONlN/bsm447-odev-G231210046/releases/tag/v1.0.0)
 - [EAS Build ayrıntıları](https://expo.dev/accounts/hsynydn/projects/teknocast-g231210046/builds/a8be99f0-6327-4e52-a85a-c6e938a646c7)
-- En fazla 1 dakikalık ekran kaydı: Eklenecek
+- [43,7 saniyelik uygulama ekran kaydı](https://github.com/ROONlN/bsm447-odev-G231210046/releases/download/v1.0.0/G231210046_TeknoCast-demo.mp4)
